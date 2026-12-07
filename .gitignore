@@ -2,7 +2,11 @@
 node_modules
 dist
 
+<<<<<<< HEAD
 # Rahasia — JANGAN pernah di-commit
+=======
+# Rahasia: JANGAN pernah di-commit
+>>>>>>> 5a994ee (Rapikan struktur untuk deploy Vercel)
 .env
 .env.*
 !.env.example
@@ -10,6 +14,19 @@ dist
 # Vercel
 .vercel
 
+<<<<<<< HEAD
 # Lain-lain
 *.log
 .DS_Store
+=======
+# Log, editor, sistem operasi
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+
+# Arsip
+*.zip
+>>>>>>> 5a994ee (Rapikan struktur untuk deploy Vercel)
