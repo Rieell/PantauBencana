@@ -2,30 +2,16 @@
   "name": "pantaubencana",
   "private": true,
   "version": "1.0.0",
-<<<<<<< HEAD
-  "type": "module",
-=======
   "description": "Portal informasi bencana alam Indonesia: peta, data kejadian, dan dashboard admin.",
   "type": "module",
   "engines": {
     "node": "22.x"
   },
->>>>>>> 5a994ee (Rapikan struktur untuk deploy Vercel)
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "server": "node server/index.js",
     "build": "vite build",
     "preview": "vite preview",
-<<<<<<< HEAD
-    "clean": "rm -rf dist",
-    "lint": "tsc --noEmit",
-    "hash-password": "node scripts/hash-password.js"
-  },
-  "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/leaflet": "^1.9.22",
-    "@vitejs/plugin-react": "^6.1.1",
-=======
     "clean": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\"",
     "lint": "tsc --noEmit",
     "db:import": "node scripts/import-sql.js",
@@ -33,7 +19,6 @@
     "ca-oneline": "node scripts/ca-to-oneline.js"
   },
   "dependencies": {
->>>>>>> 5a994ee (Rapikan struktur untuk deploy Vercel)
     "bcryptjs": "^3.0.3",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
@@ -43,25 +28,6 @@
     "motion": "^12.23.24",
     "mysql2": "^3.11.3",
     "react": "^19.0.1",
-<<<<<<< HEAD
-    "react-dom": "^19.0.1",
-    "vite": "^8.3.0"
-  },
-  "devDependencies": {
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.14.0",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "autoprefixer": "^10.4.21",
-    "esbuild": "^0.25.0",
-    "tailwindcss": "^4.3.3",
-    "tsx": "^4.21.0",
-    "typescript": "^7.0.2"
-  },
-  "description": "Portal informasi bencana alam Indonesia: peta, data kejadian, dan dashboard admin.",
-  "engines": {
-    "node": ">=20"
-=======
     "react-dom": "^19.0.1"
   },
   "devDependencies": {
@@ -75,6 +41,5 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "vite": "^8.3.0"
->>>>>>> 5a994ee (Rapikan struktur untuk deploy Vercel)
   }
 }
